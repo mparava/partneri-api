@@ -1,0 +1,21 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PartneriApi", "PartneriApi\PartneriApi.csproj", "{105A03D1-F93B-45D8-A339-DEA816B82749}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{D027B219-00C5-452C-A511-50EA777D6AD1}"
+	ProjectSection(SolutionItems) = preProject
+		compose.yaml = compose.yaml
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{105A03D1-F93B-45D8-A339-DEA816B82749}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{105A03D1-F93B-45D8-A339-DEA816B82749}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{105A03D1-F93B-45D8-A339-DEA816B82749}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{105A03D1-F93B-45D8-A339-DEA816B82749}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

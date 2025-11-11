@@ -1,0 +1,7 @@
+﻿services:
+  partneriapi:
+    image: partneriapi
+    build:
+      context: .
+      dockerfile: PartneriApi/Dockerfile
+
